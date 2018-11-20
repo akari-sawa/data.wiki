@@ -5,4 +5,4 @@
 プレイ時間は１～２時間を想定
 出来るだけピュアな、プレイして癒されるようなゲーム
 
-https://akari-sawa.github.io/data/data/index.html
+https://akari-sawa.github.io/data/index.html
